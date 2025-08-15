@@ -1,5 +1,6 @@
 Forked from
-[flutter_maps_launcher](https://github.com/pikaju/flutter-maps-launcher/commit/92d829e56d64f78644f502b25e412f7f994856a6).
+[flutter_maps_launcher](https://github.com/pikaju/flutter-maps-launcher/commit/92d829e56d64f78644f502b25e412f7f994856a6) due to
+[Pub Get Fails on a New Project with Maps Launcher](https://github.com/pikaju/flutter-maps-launcher/issues/54).
 
 Truly, I just updated the gradle build information. No other changes necessary.
 
@@ -19,21 +20,11 @@ the plugin will simply launch [Google Maps](https://developers.google.com/maps/d
 ```dart
 import 'package:maps_launcher/maps_launcher.dart';
 
-...
+// ...
 
-MapsLauncher.launchQuery
-('1600 Amphitheatre Pkwy, Mountain View, CA 94043, USA
-'
-);
+MapsLauncher.launchQuery('1600 Amphitheatre Pkwy, Mountain View, CA 94043, USA');
 
-MapsLauncher.
-launchCoordinates
-(
-37.4220041
-,
--
-122.0862462
-);
+MapsLauncher.launchCoordinates(37.4220041, -122.0862462);
 ```
 
 ## Supported SDK versions
