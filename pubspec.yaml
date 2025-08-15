@@ -24,7 +24,7 @@ flutter:
   plugin:
     platforms:
       android:
-        package: com.example.maps_launcher
+        package: com.mosaicpower.maps_launcher
         pluginClass: MapsLauncherPlugin
       ios:
         pluginClass: MapsLauncherPlugin
